@@ -24,12 +24,12 @@ Enable Utility Belt networking on each character:
 3. Click `Tags`
 4. Assign the following network tags for each mule:
 
-- Armor mule = `armor_mule, three`
-- Clothing mule = `clothing_mule, three`
-- Jewelry mule = `jewelry_mule, three`
-- Rare mule = `rare_mule, three`
-- Salvage mule = `salvage_mule, three`
-- Weapon mule = `weapon_mule, three`
+- Armor mule = `three`
+- Clothing mule = `three`
+- Jewelry mule = `three`
+- Rare mule = `three`
+- Salvage mule = `three`
+- Weapon mule = `three`
 
 Also make sure to enable `Track All Items` in Virindi Global Inventory, let all items scan before logging off, and confirm that `/ub opt set VTank.PatchExpressionEngine true` is enabled.
 
